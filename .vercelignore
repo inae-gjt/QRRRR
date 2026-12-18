@@ -1,0 +1,4 @@
+# Vercel에는 체험판(demo 폴더)만 올린다. 실제 서비스(서버) 코드는 Vercel에서 돌지 않는다.
+/*
+!/demo
+!/vercel.json
