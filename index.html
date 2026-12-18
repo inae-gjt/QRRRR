@@ -191,7 +191,7 @@ table.resp td,table.resp th{white-space:nowrap;font-size:14px;padding:6px 10px}
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="vendor/qrcode.js"></script>
+<script src="qrcode.js"></script>
 <script>
 {
 const KEY = 'qrs-demo-v1';
@@ -562,7 +562,7 @@ async function saveFile(filename, data) {
 }
 let excelP;
 function loadExcel() {
-  excelP ||= new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'vendor/exceljs.min.js'; sc.onload = () => ok(window.ExcelJS); sc.onerror = () => { excelP = null; no(new Error('load')); }; document.head.appendChild(sc); });
+  excelP ||= new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'exceljs.min.js'; sc.onload = () => ok(window.ExcelJS); sc.onerror = () => { excelP = null; no(new Error('load')); }; document.head.appendChild(sc); });
   return excelP;
 }
 async function exportXlsx(s) {
